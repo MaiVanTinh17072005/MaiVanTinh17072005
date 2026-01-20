@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mai%20Van%20Tinh&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=gradient" />
-
-## 👋 Hi, I'm Mai Van Tinh
+# 👋 Hi, I'm Mai Van Tinh
 
 ### 🎯 Aspiring Backend Developer | VKU Student
 
 <p>
   <a href="mailto:maivantinh17072005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email"/>
+    📧 maivantinh17072005@gmail.com
   </a>
+  •
   <a href="https://www.facebook.com/mai.v.tinh.99822">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=1877F2" alt="Facebook"/>
+    Facebook
   </a>
+  •
   <a href="https://www.instagram.com/tinhmai1707/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" alt="Instagram"/>
+    Instagram
   </a>
 </p>
 
@@ -40,56 +40,25 @@
 
 ### Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
-</p>
+**Java** • **JavaScript** • **Node.js** • **Python** • **C++** • **Kotlin**
 
 ### Frameworks & Libraries
 
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white" alt="Maven"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white" alt="JWT"/>
-</p>
+**Spring Boot** • **Express.js** • **Bootstrap** • **Tailwind CSS** • **Maven** • **JWT**
 
 ### Databases
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-</p>
+**MySQL** • **PostgreSQL** • **SQL Server** • **Redis**
 
 ### Tools & Platforms
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-</p>
+**Git** • **Docker** • **IntelliJ IDEA** • **VS Code** • **Postman**
 
 ---
 
 ## 💼 Featured Projects
 
-<div align="center">
-
 ### 🎮 Discord Mini
-
-<img src="https://img.shields.io/badge/Backend_Project-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Mini"/>
-
-</div>
 
 **Backend API inspired by Discord's architecture**
 
@@ -116,48 +85,26 @@
 
 ---
 
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MaiVanTinh17072005&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaiVanTinh17072005&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MaiVanTinh17072005&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=C9D1D9" alt="GitHub Streak"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=MaiVanTinh17072005&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies"/>
-
-</div>
-
 ---
 
 ## 🌱 Currently Exploring
 
 ```javascript
 const currentFocus = {
-    learning: [
-        "Backend Architecture & Design Patterns",
-        "RESTful API Best Practices",
-        "Microservices Architecture",
-        "System Design Fundamentals",
-        "Docker & Container Orchestration",
-        "Database Optimization"
-    ],
-    nextGoals: [
-        "Spring Boot Framework",
-        "Redis Caching",
-        "Message Queues (RabbitMQ/Kafka)",
-        "Cloud Platforms (AWS/GCP)"
-    ]
+  learning: [
+    "Backend Architecture & Design Patterns",
+    "RESTful API Best Practices",
+    "Microservices Architecture",
+    "System Design Fundamentals",
+    "Docker & Container Orchestration",
+    "Database Optimization",
+  ],
+  nextGoals: [
+    "Spring Boot Framework",
+    "Redis Caching",
+    "Message Queues (RabbitMQ/Kafka)",
+    "Cloud Platforms (AWS/GCP)",
+  ],
 };
 ```
 
@@ -200,19 +147,7 @@ const currentFocus = {
 
 I'm always interested in collaborating on exciting backend projects or discussing technology!
 
-<p>
-  <a href="mailto:maivantinh17072005@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://www.facebook.com/mai.v.tinh.99822">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  <a href="https://www.instagram.com/tinhmai1707/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=MaiVanTinh17072005&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+📧 [Email](mailto:maivantinh17072005@gmail.com) • [Facebook](https://www.facebook.com/mai.v.tinh.99822) • [Instagram](https://www.instagram.com/tinhmai1707/)
 
 </div>
 
@@ -224,29 +159,27 @@ I'm always interested in collaborating on exciting backend projects or discussin
 
 _Feel free to explore my repositories and don't hesitate to reach out!_
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
-
 </div>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,24&height=200&section=header&text=日本語版&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=gradient" />
-
-## 👋 はじめまして、マイ・ヴァン・ティンです
+# 👋 はじめまして、マイ・ヴァン・ティンです
 
 ### 🎯 バックエンドエンジニア志望 | VKU 在学中
 
 <p>
   <a href="mailto:maivantinh17072005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email"/>
+    📧 maivantinh17072005@gmail.com
   </a>
+  •
   <a href="https://www.facebook.com/mai.v.tinh.99822">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=1877F2" alt="Facebook"/>
+    Facebook
   </a>
+  •
   <a href="https://www.instagram.com/tinhmai1707/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" alt="Instagram"/>
+    Instagram
   </a>
 </p>
 
@@ -272,53 +205,25 @@ _Feel free to explore my repositories and don't hesitate to reach out!_
 
 ### プログラミング言語
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
-</p>
+**Java** • **C++** • **JavaScript** • **Node.js** • **Python** • **Kotlin**
 
 ### フレームワーク・ライブラリ
 
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-</p>
+**Spring Boot** • **Express.js** • **Bootstrap** • **Tailwind CSS**
 
 ### データベース
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-</p>
+**MySQL** • **PostgreSQL** • **SQL Server** • **Redis**
 
 ### ツール・プラットフォーム
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-</p>
+**Git** • **Docker** • **IntelliJ IDEA** • **VS Code**
 
 ---
 
 ## 💼 代表プロジェクト
 
-<div align="center">
-
 ### 🎮 Discord Mini
-
-<img src="https://img.shields.io/badge/Backend_Project-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Mini"/>
-
-</div>
 
 **Discord のアーキテクチャを参考にしたバックエンド API**
 
@@ -345,20 +250,20 @@ _Feel free to explore my repositories and don't hesitate to reach out!_
 
 ```javascript
 const currentFocus = {
-    learning: [
-        "バックエンドアーキテクチャ・デザインパターン",
-        "RESTful APIのベストプラクティス",
-        "マイクロサービスアーキテクチャ",
-        "システム設計の基礎",
-        "Docker・コンテナオーケストレーション",
-        "データベース最適化"
-    ],
-    nextGoals: [
-        "Spring Bootフレームワーク",
-        "Redisキャッシング",
-        "メッセージキュー（RabbitMQ/Kafka）",
-        "クラウドプラットフォーム（AWS/GCP）"
-    ]
+  learning: [
+    "バックエンドアーキテクチャ・デザインパターン",
+    "RESTful APIのベストプラクティス",
+    "マイクロサービスアーキテクチャ",
+    "システム設計の基礎",
+    "Docker・コンテナオーケストレーション",
+    "データベース最適化",
+  ],
+  nextGoals: [
+    "Spring Bootフレームワーク",
+    "Redisキャッシング",
+    "メッセージキュー（RabbitMQ/Kafka）",
+    "クラウドプラットフォーム（AWS/GCP）",
+  ],
 };
 ```
 
@@ -401,17 +306,7 @@ const currentFocus = {
 
 エキサイティングなバックエンドプロジェクトでのコラボレーションや技術についてのディスカッションに常に興味があります！
 
-<p>
-  <a href="mailto:maivantinh17072005@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://www.facebook.com/mai.v.tinh.99822">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  <a href="https://www.instagram.com/tinhmai1707/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-</p>
+📧 [Email](mailto:maivantinh17072005@gmail.com) • [Facebook](https://www.facebook.com/mai.v.tinh.99822) • [Instagram](https://www.instagram.com/tinhmai1707/)
 
 </div>
 
@@ -422,7 +317,5 @@ const currentFocus = {
 ### ⭐ プロフィールをご覧いただき、ありがとうございます！
 
 _リポジトリをぜひご覧ください。お気軽にご連絡ください！_
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,24&height=120&section=footer" />
 
 </div>
